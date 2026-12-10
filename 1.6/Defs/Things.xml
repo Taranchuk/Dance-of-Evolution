@@ -46,7 +46,7 @@ While it is clear the original host remains at least somewhat in control of thei
     <ThingDef ParentName="MealBase">
         <defName>DE_FungalSlurry</defName>
         <label>fungal slurry</label>
-        <description>text.todo</description>
+        <description>A thick slurry with the consistency of wet clay. Its specialized mold has rendered all the ingredients used to make it adapted for the consumtion of fungal servants or their nexus. Baseline humans are not equipped to digest this disgusting sludge.</description>
         <graphicData>
             <texPath>Things/Item/Meal/FungalSlurry</texPath>
             <graphicClass>Graphic_Single</graphicClass>
